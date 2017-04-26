@@ -29,9 +29,9 @@
 # Flux là gì
 * Flux là 1 kiến trúc ứng dụng javascript, không phải là 1 framework
 * Flux gồm các thành phần chính sau: Action , Dispatcher, Stores, view
-#1 kiến trúc flux đơn giản
+# 1 kiến trúc flux đơn giản
 ![see](https://github.com/UDPT-2017/seminar-react-flux-1312415-1312420/blob/master/images/image3.png).
-#1 kiến trúc flux phức tạp hơn
+# 1 kiến trúc flux phức tạp hơn
 ![see](https://github.com/UDPT-2017/seminar-react-flux-1312415-1312420/blob/master/images/image4.png).
 # Dispatcher
 * Dispatcher  quản lý tất cả dòng dữ liệu
