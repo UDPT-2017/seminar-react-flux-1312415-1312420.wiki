@@ -13,6 +13,5 @@
 * Sau khi hiểu về react thì tốc độ việc phát triển ứng dụng sẽ được cải thiện
 ###Component là gì?
 * Component giúp giao diện tách thành các khối cách biệt và có thể tái sử dụng
-* Tạo bởi “React.createClass()” hoặc “extends React.Component”
-[hello](https://github.com/UDPT-2017/seminar-react-flux-1312415-1312420/blob/master/images/image1.png).
+* Tạo bởi “React.createClass()” hoặc “extends React.Component” ![see](https://github.com/UDPT-2017/seminar-react-flux-1312415-1312420/blob/master/images/image1.png).
 
