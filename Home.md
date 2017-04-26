@@ -14,4 +14,9 @@
 ###Component là gì?
 * Component giúp giao diện tách thành các khối cách biệt và có thể tái sử dụng
 * Tạo bởi “React.createClass()” hoặc “extends React.Component” ![see](https://github.com/UDPT-2017/seminar-react-flux-1312415-1312420/blob/master/images/image1.png).
+### Props và State
+* Props được đẩy xuống từ parent component và chứa dữ liệu của component 
+* State chứa trạng thái của component
+* Nếu component xác nhận state đã thay đổi component sẽ xác nhận lại bằng cách            re-render component
+* Props được tiếp cận thông qua “this.props” và state qua “this.state”
 
