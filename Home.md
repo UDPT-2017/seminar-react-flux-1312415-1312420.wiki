@@ -19,4 +19,9 @@
 * State chứa trạng thái của component
 * Nếu component xác nhận state đã thay đổi component sẽ xác nhận lại bằng cách            re-render component
 * Props được tiếp cận thông qua “this.props” và state qua “this.state”
-
+![see](https://github.com/UDPT-2017/seminar-react-flux-1312415-1312420/blob/master/images/image2.png).
+###Virtual DOM
+* Được sử dụng để làm tăng tính hiệu quả cho việc re-render DOM
+* Chỉ re-render khi state thay đổi
+* Sử dụng 2 cây ảo (mới và cũ) để tìm điểm khác biệt và cập nhật DOM thật
+* Không cập nhật toàn bộ component trong DOM mà chỉ tính toán và cập nhật 1 phần
