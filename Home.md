@@ -1,2 +1,14 @@
 # Welcome to the seminar-react-flux-1312415-1312420 wiki!
 
+### React là gì?
+* React là 1 thư viện JavaScript được phát triển bởi facebook dùng để xây dựng giao diện người dùng. React không phải là 1 framework MVC mà chỉ là View. React không thể một mình xây dựng 1 web app chỉ dùng react
+### Ưu điểm của react
+*Dễ dàng biết được components sẽ render gì
+*Dễ dàng sử dụng cả JS và Html
+*React rất nhanh không sử dụng DOM mà sử dụng virtual DOM
+*Có extension giúp debug dễ hơn
+*Dễ đọc và hiểu các views
+*Nếu trang web cần cập nhật dữ liệu nhiều hoặc là dữ liệu  thời gian thật thì React rất hiệu quả
+*Component được tái sử dụng nhiều lần
+*Sau khi hiểu về react thì tốc độ việc phát triển ứng dụng sẽ được cải thiện
+
