@@ -11,4 +11,8 @@
 * Nếu trang web cần cập nhật dữ liệu nhiều hoặc là dữ liệu  thời gian thật thì React rất hiệu quả
 * Component được tái sử dụng nhiều lần
 * Sau khi hiểu về react thì tốc độ việc phát triển ứng dụng sẽ được cải thiện
+###Component là gì?
+* Component giúp giao diện tách thành các khối cách biệt và có thể tái sử dụng
+* Tạo bởi “React.createClass()” hoặc “extends React.Component”
+[hello](https://github.com/UDPT-2017/seminar-react-flux-1312415-1312420/blob/master/images/image1.png).
 
