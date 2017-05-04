@@ -42,7 +42,7 @@
 * Đăng ký hàm callback với dispatcher
 * Hàm callback nhận tham số là 1 action
 ## Action và Action creator
-* Action được tạo bằng hoạt động cần xử lý
+* Action tạo bằng hoạt động cần xử lý
 * Action là Object Javascript chứa loại action và dữ liệu
 * Store sử dụng loại action để phân biệt giữa các action
 * Action creator là phương thức dùng để tạo action
