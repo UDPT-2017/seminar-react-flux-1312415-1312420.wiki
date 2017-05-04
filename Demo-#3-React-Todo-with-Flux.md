@@ -6,3 +6,70 @@ Demo cũng tương tự như Demo#2 tuy nhiên thiết kế theo kiến trúc Fl
 Dựa vào kiến trúc flux
 
 ![see](https://github.com/UDPT-2017/seminar-react-flux-1312415-1312420/blob/master/images/image3.png)
+
+Thay vì ta lưu dữ liệu todo trong state của ManagerList như ở Demo 2 ta tạo TodoStore lưu dữ liệu trong Store và cho truy xuất lấy hết todo hoặc tạo todo mới.
+````
+import {EventEmitter} from "events";
+import Dispatcher from "../dispatcher/dispatcher";
+
+class TodoStore extends EventEmitter {
+    constructor() {
+        super();
+        this.todo = [];
+    }
+
+    createTodo(text) {
+        this.todo.push(text);
+        this.emit('change');
+    }
+
+    getAll() {
+        return this.todo;
+    }
+
+}
+const todoStore = new TodoStore;
+```` 
+
+Vậy mỗi lần ManagerList khởi tạo hay cập nhật sẽ lấy dữ liệu trực tiếp từ store
+````
+var TodoStore = require('../store/TodoStore');
+
+class ListManager extends Component {
+    constructor(props) {
+        super(props);
+        this.state = {
+            items: TodoStore.getAll(),
+            newItemText: ''
+        }
+    }
+    getTodo() {
+        this.setState({
+            items: TodoStore.getAll(),
+            newItemText: ''
+        })
+    }
+.....
+````
+Tiếp theo ta tạo dispatcher từ Dispatcher của Flux
+````
+var Dispatcher = require('flux').Dispatcher;
+var dispatcher = new Dispatcher;
+
+module.exports = dispatcher;
+````
+Ta cũng tạo action và thêm 1 action "createTodo" giúp tạo todo và cho dispatcher dispatch action nếu như action được gọi
+Action gồm 2 phần tử là loại action giúp phân biệt các action và dữ liệu cho action đó
+````
+import dispatcher from '../dispatcher/dispatcher';
+
+export function createTodo(text) {
+    dispatcher.dispatch({
+        type: 'CREATE_TODO',
+        text
+    })
+}
+````
+Quay về store ta phải đăng ký action handler để xử lý các action
+
+
