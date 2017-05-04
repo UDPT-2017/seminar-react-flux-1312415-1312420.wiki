@@ -70,6 +70,50 @@ export function createTodo(text) {
     })
 }
 ````
-Quay về store ta phải đăng ký action handler để xử lý các action
+Quay về store ta phải đăng ký action handler để xử lý các action theo từng loại
+````
+Dispatcher.register(function (action) {
+    switch (action.type) {
+        case "CREATE_TODO": {
+            todoStore.createTodo(action.text);
+            return;
+        }
+    }
+});
+````
+ta nhớ hàm createTodo nếu như todo của store được thêm vào thành công store sẽ phát tín hiệu change cho các component đang nghe store này
+````
+createTodo(text) {
+        this.todo.push(text);
+        this.emit('change');
+    }
+````
+quay về ListManager nếu như 1 todo được submit thì ta gọi action để xử lý 
+````
+handleSubmit(e) {
+        e.preventDefault();
+
+        TodoAction.createTodo(this.state.newItemText);
+
+    }
+````
+Ở ListManager ta thêm 1 listener sau khi ListManager render bằng componentDidMount() và bỏ listener bằng componentWillUnmount()
+Listener này khi  
+````
+getTodo() {
+        this.setState({
+            items: TodoStore.getAll(),
+            newItemText: ''
+        })
+    }
+
+    componentDidMount() {
+        TodoStore.on('change', this.getTodo.bind(this));
+    }
+
+    componentWillUnmount() {
+        TodoStore.removeListener("change",this.getTodo.bind(this))
+    }
+````
 
 
