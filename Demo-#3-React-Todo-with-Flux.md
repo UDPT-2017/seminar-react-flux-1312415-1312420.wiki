@@ -98,7 +98,7 @@ handleSubmit(e) {
     }
 ````
 Ở ListManager ta thêm 1 listener sau khi ListManager render bằng componentDidMount() và bỏ listener bằng componentWillUnmount()
-Listener này khi  
+Listener này khi nhận được event change từ TodoStore sẽ cập nhập toàn bộ ListManager lấy toto từ Store
 ````
 getTodo() {
         this.setState({
@@ -115,5 +115,11 @@ getTodo() {
         TodoStore.removeListener("change",this.getTodo.bind(this))
     }
 ````
+### Kết luận 
+Vậy thì todoApp cũng tương tự như Demo#2 tuy nhiên có sử dụng kiến trúc Flux và hoạt động như sau
+ListManager lấy dữ liệu todo cho state từ TodoStore và listen theo Store nếu Store phát tín hiệu change
+ListManager thêm 1 todo thì gọi cho Action, Action tạo 1 action mới với loại action là CREATE_TODO và dữ liệu là todo đó dispatch bằng Dispatcher, Dispatcher sẽ gọi hàm mà Store đã đăng ký để xử lý action, sau khi xử lý action đó Store sẽ phát tín hiệu "change" cho tất cả ListManager đang listen Store, ListManager nhận tín hiệu "change" sẽ cập nhập toàn bộ ListManager bằng cách lấy toto từ Store
+## demo
 
+![see](https://github.com/UDPT-2017/seminar-react-flux-1312415-1312420/blob/master/images/demo%233.gif).
 
