@@ -34,7 +34,7 @@ class List extends React.Component{
 }
 ````
 #### List
-ListItem nhận các prop items của component bên trên đổ xuống và với mỗi items trả về 1 ListItem với text là text của item đó
+ListItem nhận các prop items của component bên trên đổ xuống và với mỗi item trả về 1 ListItem và đổ vào đó text là item đó
 ````
 class List extends React.Component{
    render () {
@@ -46,4 +46,36 @@ class List extends React.Component{
 
 }
 ```` 
+### ListManager
+ListManager gồm có state là chuỗi items và biến newItemText, List Manager trả về 1 form và 1 component List với props là items của ListManager. Mỗi khi form submit thì state sẽ chèn thêm dữ liệu vào items và thực hiện setState để reRender toàn bộ component ListManager khi đó List cũng sẽ được update do items đã thay đổi
+````
+constructor(props){
+        super(props);
+        this.state = {
+            items: [],
+            newItemText: ''
+        }
+    }
+    onChange(e) {
+        this.setState({newItemText: e.target.value});
+    }
+    handleSubmit(e) {
+        e.preventDefault();
 
+        var currentItems = this.state.items;
+        currentItems.push(this.state.newItemText);
+        this.setState({items: currentItems, newItemText:''});
+    }
+    render() {
+        return (
+            <div>
+                <h3>{this.props.title}</h3>
+                <form onSubmit={this.handleSubmit.bind(this)}>
+                    <input onChange={this.onChange.bind(this)} value={this.state.newItemText} />
+                    <button>Add</button>
+                </form>
+                <List items={this.state.items}/>
+            </div>
+        )
+    }
+````
