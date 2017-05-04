@@ -79,3 +79,18 @@ constructor(props){
         )
     }
 ````
+sau đó ta gán component ListManager cho id todo1 và todo2 đổ vào dữ liệu props title cho mỗi component
+````
+ReactDOM.render(<ListManager title="todo"/>, document.getElementById('todo'));
+ReactDOM.render(<ListManager title="todo2"/>, document.getElementById('todo2'));
+````
+sau đó trên trang view ta có thể sử dụng chỉ việc gọi id
+````
+    <div id="todo">
+
+    </div>
+    <div id="todo2">
+
+    </div>
+````
+Ta thấy 2 component là riêng biệt không có liên lạc với nhau mặc dù cùng là TodoList ta sẽ xử lý vấn đề này bằng Flux ở demo 3
