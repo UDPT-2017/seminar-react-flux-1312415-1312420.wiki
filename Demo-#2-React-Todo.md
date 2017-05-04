@@ -47,7 +47,7 @@ class List extends React.Component{
 }
 ```` 
 ### ListManager
-ListManager gồm có state là chuỗi items và biến newItemText, List Manager trả về 1 form và 1 component List với props là items của ListManager. Mỗi khi form submit thì state sẽ chèn thêm dữ liệu vào items và thực hiện setState để reRender toàn bộ component ListManager khi đó List cũng sẽ được update do items đã thay đổi
+ListManager gồm có props là title và state là chuỗi items và biến newItemText, List Manager trả về 1 h3 của title của props, 1 form và 1 component List với props là items của ListManager. Mỗi khi form submit thì state sẽ chèn thêm dữ liệu vào items và thực hiện setState để reRender toàn bộ component ListManager khi đó List cũng sẽ được update do items đã thay đổi
 ````
 constructor(props){
         super(props);
