@@ -93,4 +93,5 @@ sau đó trên trang view ta có thể sử dụng chỉ việc gọi id
 
     </div>
 ````
+![see](https://github.com/UDPT-2017/seminar-react-flux-1312415-1312420/blob/master/images/demo#2.png).
 Ta có thể thấy React giúp tái sử dụng các component dễ dàng tuy nhiên 2 component là riêng biệt không có liên lạc với nhau mặc dù cùng xử lý todo, ta sẽ xử lý vấn đề này bằng kiến trúc Flux ở demo 3
