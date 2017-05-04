@@ -1,6 +1,6 @@
 demo1
 Ta biên dịch phần javascript Xml của React thành javascript bình thường mà browser có thể đọc được thông qua babel và tạo component đầu tiên sau đó render nó cho id "buttonhere"<div id="buttonhere"></div>
-
+````
     <div id="buttonhere"></div>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/react/15.4.2/react.min.js"></script>
@@ -23,3 +23,4 @@ Ta biên dịch phần javascript Xml của React thành javascript bình thư�
         });
         ReactDOM.render(<PinkButton />, document.getElementById("buttonhere"));
          </script>
+````
