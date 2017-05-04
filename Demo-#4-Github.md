@@ -1,6 +1,7 @@
 demo này cũng tương tự như Todo với Flux tuy nhiên store sẽ sử dụng Ajax để gọi tới API của github để lấy dữ liệu và app này cũng có sử dụng react router v4, kết hợp với Express
-ở Store của app này sử dụng 2 hàm ajax để lấy dữ liệu người dùng và lấy các repository của người dùng 
+
 ## Ajax
+ở Store của app này sử dụng 2 hàm ajax để lấy dữ liệu người dùng và lấy các repository của người dùng 
 ````
  getUserData() {
         $.ajax({
