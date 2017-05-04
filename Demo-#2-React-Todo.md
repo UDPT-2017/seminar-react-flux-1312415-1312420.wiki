@@ -93,4 +93,4 @@ sau đó trên trang view ta có thể sử dụng chỉ việc gọi id
 
     </div>
 ````
-Ta thấy 2 component là riêng biệt không có liên lạc với nhau mặc dù cùng là TodoList ta sẽ xử lý vấn đề này bằng Flux ở demo 3
+Ta thấy 2 component là riêng biệt không có liên lạc với nhau mặc dù cùng xử lý todo, ta sẽ xử lý vấn đề này bằng kiến trúc Flux ở demo 3
